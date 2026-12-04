@@ -6,38 +6,61 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>CSS Selectors</title>
+
+    <!-- Google Fonts: tipografía para todo el documento (Regla 1) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome: iconos para el documento -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Hoja de estilos externa -->
+    <link rel="stylesheet" href="estils.css">
 </head>
 
 <body>
-    <h1>CSS Selectors</h1>
+    <!-- Regla 3: h1 centrado, subrayado y en darkcyan, con icono de Font Awesome -->
+    <h1><i class="fa-solid fa-code"></i> CSS Selectors</h1>
+
+    <!-- Regla 2: body sin margen y con padding lateral del 20% -->
     <p>A CSS selector selects the HTML element(s) you want to style.</p>
+
+    <!-- Regla 5: .selectors con padding del 5%, borde 1px solid darkcyan y border-radius de 5px -->
     <div class="selectors">
-        <h2>CSS Selectors</h2>
+        <!-- Regla 7: agrupación de selectores h2.selector y h2#universal -->
+        <h2 class="selector">CSS Selectors</h2>
         <p>CSS selectors are used to "find" (or select) the HTML elements you want to style.</p>
         <p>We can divide CSS selectors into five categories:</p>
+        <!-- Regla 9: enlaces <a> hijos directos de <li> sin subrayado -->
         <ul>
             <li>Simple selectors (select elements based on name, id, class)</li>
-            <li>Combinator selectors (select elements based on a specific relationship between them)</li>
-            <li>Pseudo-class selectors (select elements based on a certain state)
+            <li><a href="https://www.w3schools.com/css/css_combinators.asp" target="_blank">Combinator selectors</a> (select elements based on a specific relationship between them)</li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_classes.asp" target="_blank">Pseudo-class selectors</a> (select elements based on a certain state)
             </li>
-            <li>Pseudo-elements selectors (select and style a part of an element)</li>
-            <li>Attribute selectors (select elements based on an attribute or attribute value)</li>
+            <li><a href="https://www.w3schools.com/css/css_pseudo_elements.asp" target="_blank">Pseudo-elements selectors</a> (select and style a part of an element)</li>
+            <li><a href="https://www.w3schools.com/css/css_attribute_selectors.asp" target="_blank">Attribute selectors</a> (select elements based on an attribute or attribute value)</li>
         </ul>
     </div>
     <hr>
+
+    <!-- Regla 4: .selector con color lightcyan | Regla 8: span en negrita 900, fondo negro y texto blanco -->
     <h2 class="selector">The CSS <span>element</span> Selector</h2>
     <p>The element selector selects HTML elements based on the element <span>name</span> (body, p, h1, h5, a, div, etc.).</p>
     <hr>
+
     <h2 class="selector">The CSS <span>id</span> Selector</h2>
     <p>The id selector uses the id attribute of an HTML element to select a specific element.</p>
     <p>The id of an element is unique within a page, so the id selector is used to select one unique element!</p>
     <p>To select an element with a specific id, write a hash <span>(#)</span> character, followed by the id of the element.</p>
     <hr>
+
     <h2 class="selector">The CSS <span>class</span> Selector</h2>
     <p>The class selector selects HTML elements with a specific class attribute.</p>
     <p>To select elements with a specific class, write a period <span>(.)</span> character, followed by the class name.</p>
     <hr>
 
+    <!-- Regla 6: #universal con color lightgoldenrodyellow | Regla 7: h2#universal -->
     <h2 id="universal">The CSS <span>Universal</span> Selector</h2>
     <p>The universal selector <span>(*)</span> selects all HTML elements on the page.</p>
 
@@ -46,16 +69,60 @@
     </div>
     <hr>
 
+    <!-- Regla 11: #gallery div con width 100% | Regla 10: h3 con fondo rgba(0, 139, 139, 0.5), padding 0.5px y radius 5px -->
     <div id="gallery">
         <div>
             <h3>CSS Syntax</h3>
-            <img src="./resources/regla_css.jpg" alt="">
+            <!-- Sustituye la ruta por la captura que hayas guardado con Recortes de Windows -->
+            <img src="Captura de pantalla 2026-12-04 114610.png" alt="CSS Syntax">
         </div>
         <div>
             <h3>All CSS Simple Selectors</h3>
-            <img src="./resources/selectors.png" alt="">
         </div>
     </div>
+
+    <!-- Tabla final recreada según el PDF -->
+    <table class="taula-selectors">
+        <thead>
+            <tr>
+                <th>Selector</th>
+                <th>Example</th>
+                <th>Example description</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>#id</td>
+                <td>#firstname</td>
+                <td>Selects the element with id="firstname"</td>
+            </tr>
+            <tr>
+                <td>.class</td>
+                <td>.intro</td>
+                <td>Selects all elements with class="intro"</td>
+            </tr>
+            <tr>
+                <td>element.class</td>
+                <td>p.intro</td>
+                <td>Selects only elements with class="intro"</td>
+            </tr>
+            <tr>
+                <td>*</td>
+                <td>*</td>
+                <td>Selects all elements</td>
+            </tr>
+            <tr>
+                <td>element</td>
+                <td>p</td>
+                <td>Selects all elements</td>
+            </tr>
+            <tr>
+                <td>element, element,</td>
+                <td>div, p</td>
+                <td>Selects all div elements and all  elements</td>
+            </tr>
+        </tbody>
+    </table>
 
 </body>
 
